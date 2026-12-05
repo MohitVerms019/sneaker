@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Nike Air Jordan 1 illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3F0EA"/>
+      <stop offset="1" stop-color="#E4DED4"/>
+    </linearGradient>
+    <linearGradient id="upper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBFAF6"/>
+      <stop offset="1" stop-color="#E9E5DC"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="24" fill="url(#bg)"/>
+  <ellipse cx="400" cy="300" rx="300" ry="175" fill="#FFFFFF" opacity="0.45"/>
+  <ellipse cx="404" cy="418" rx="286" ry="32" fill="#1A1A1A" opacity="0.13"/>
+  <g>
+    <path d="M566 252 C566 220 580 186 606 168 C632 150 666 150 688 166 C710 182 716 208 712 234 L706 342 L560 342 Z" fill="#171717"/>
+    <path d="M96 320 C120 298 160 292 200 286 C252 278 312 268 356 248 C392 232 412 200 442 184 C470 170 502 174 530 188 C560 202 590 210 590 238 L590 340 L96 340 Z" fill="url(#upper)"/>
+    <path d="M96 340 L712 340 L712 366 C712 378 702 386 688 386 L124 392 C104 392 90 380 92 364 Z" fill="#FFFFFF"/>
+    <path d="M92 382 L714 378 C728 378 732 388 724 398 L708 410 L120 414 C98 414 84 400 92 382 Z" fill="#C8102E"/>
+    <path d="M96 320 C120 298 160 292 200 286 C240 280 274 273 300 266 L305 340 L96 340 Z" fill="#FFFFFF" opacity="0.62"/>
+    <path d="M556 258 C588 262 624 268 658 274 L664 340 L552 340 Z" fill="#171717"/>
+    <path d="M221 336 C321 326 431 305 585 260 C560 290 500 316 430 330 C350 346 270 346 221 336 Z" fill="#C8102E"/>
+    <g stroke="#CFCAC0" stroke-width="6" stroke-linecap="round" opacity="0.9">
+      <path d="M334 272 L434 254"/>
+      <path d="M348 292 L452 272"/>
+      <path d="M364 312 L470 290"/>
+      <path d="M382 330 L486 310"/>
+    </g>
+    <g fill="#B7B0A4">
+      <circle cx="338" cy="268" r="6"/>
+      <circle cx="352" cy="288" r="6"/>
+      <circle cx="368" cy="308" r="6"/>
+      <circle cx="386" cy="326" r="6"/>
+    </g>
+    <path d="M664 185 C684 181 702 191 706 210 L708 258 L664 258 Z" fill="#C8102E"/>
+    <path d="M586 170 C604 156 636 152 660 158 L664 185 C638 180 610 182 590 192 Z" fill="#F3F0EA" opacity="0.85"/>
+  </g>
+</svg>

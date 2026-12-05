@@ -1,0 +1,17 @@
+{
+  "name": "nike-3d-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nike 3D Studio - a 3D sneaker viewer and colour customisation tool",
+  "scripts": {
+    "setup": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "models": "npm --prefix backend run models",
+    "dev": "concurrently -n api,web -c cyan,green \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

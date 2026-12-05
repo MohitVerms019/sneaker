@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Nike Air Force 1 illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4F2EC"/>
+      <stop offset="1" stop-color="#E7E3D8"/>
+    </linearGradient>
+    <linearGradient id="upper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBFAF6"/>
+      <stop offset="1" stop-color="#E9E6DD"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="24" fill="url(#bg)"/>
+  <ellipse cx="400" cy="300" rx="300" ry="170" fill="#FFFFFF" opacity="0.5"/>
+  <ellipse cx="404" cy="416" rx="286" ry="34" fill="#1A1A1A" opacity="0.12"/>
+  <g>
+    <path d="M96 320 C120 298 160 292 200 286 C252 278 312 268 356 248 C392 232 412 198 442 183 C470 169 500 174 528 188 C566 208 618 224 664 238 C700 248 722 268 728 298 L728 340 L96 340 Z" fill="url(#upper)"/>
+    <path d="M96 340 L728 340 L728 366 C728 378 718 386 704 386 L124 392 C104 392 90 380 92 364 Z" fill="#FFFFFF"/>
+    <path d="M92 382 L730 378 C744 378 748 388 740 398 L724 410 L120 414 C98 414 84 400 92 382 Z" fill="#C9AE8B"/>
+    <path d="M96 320 C120 298 160 292 200 286 C240 280 274 273 300 266 L305 340 L96 340 Z" fill="#FFFFFF" opacity="0.65"/>
+    <path d="M221 336 C321 326 431 305 585 260 C560 290 500 316 430 330 C350 346 270 346 221 336 Z" fill="#171717"/>
+    <g stroke="#CFCAC0" stroke-width="6" stroke-linecap="round" opacity="0.9">
+      <path d="M334 272 L434 254"/>
+      <path d="M348 292 L452 272"/>
+      <path d="M364 312 L470 290"/>
+      <path d="M382 330 L486 310"/>
+    </g>
+    <g fill="#B7B0A4">
+      <circle cx="338" cy="268" r="6"/>
+      <circle cx="352" cy="288" r="6"/>
+      <circle cx="368" cy="308" r="6"/>
+      <circle cx="386" cy="326" r="6"/>
+    </g>
+    <path d="M556 244 C590 252 632 262 664 270 L668 320 C632 308 588 298 552 292 Z" fill="#F4F2EC" stroke="#D8D3C8" stroke-width="3"/>
+    <text x="590" y="312" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#9A9386" letter-spacing="2">AIR</text>
+  </g>
+</svg>

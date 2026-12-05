@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Nike Dunk Low illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F3EE"/>
+      <stop offset="1" stop-color="#E6E2D9"/>
+    </linearGradient>
+    <linearGradient id="upper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FCFBF8"/>
+      <stop offset="1" stop-color="#EAE7DF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="24" fill="url(#bg)"/>
+  <ellipse cx="400" cy="300" rx="300" ry="170" fill="#FFFFFF" opacity="0.5"/>
+  <ellipse cx="404" cy="416" rx="286" ry="34" fill="#1A1A1A" opacity="0.12"/>
+  <g>
+    <path d="M96 322 C120 300 160 294 200 288 C252 280 312 270 356 250 C392 234 412 204 442 190 C470 177 500 180 528 194 C566 214 618 230 664 244 C700 254 722 272 728 302 L728 340 L96 340 Z" fill="url(#upper)"/>
+    <path d="M96 340 L728 340 L728 366 C728 378 718 386 704 386 L124 392 C104 392 90 380 92 364 Z" fill="#FFFFFF"/>
+    <path d="M92 382 L730 378 C744 378 748 388 740 398 L724 410 L120 414 C98 414 84 400 92 382 Z" fill="#191919"/>
+    <path d="M96 322 C120 300 160 294 200 288 C240 282 274 275 300 268 L305 340 L96 340 Z" fill="#191919"/>
+    <path d="M556 256 C588 262 624 270 658 278 L664 340 L552 340 Z" fill="#191919"/>
+    <path d="M221 336 C321 326 431 305 585 260 C560 290 500 316 430 330 C350 346 270 346 221 336 Z" fill="#191919"/>
+    <g stroke="#D2CDC3" stroke-width="6" stroke-linecap="round" opacity="0.9">
+      <path d="M334 272 L434 254"/>
+      <path d="M348 292 L452 272"/>
+      <path d="M364 312 L470 290"/>
+      <path d="M382 330 L486 310"/>
+    </g>
+    <g fill="#B7B0A4">
+      <circle cx="338" cy="268" r="6"/>
+      <circle cx="352" cy="288" r="6"/>
+      <circle cx="368" cy="308" r="6"/>
+      <circle cx="386" cy="326" r="6"/>
+    </g>
+    <path d="M668 255 C694 264 716 278 724 300 L726 320 L670 320 Z" fill="#191919"/>
+  </g>
+</svg>

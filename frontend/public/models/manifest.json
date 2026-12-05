@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "air-force-1",
+    "parts": [
+      "upper",
+      "toeBox",
+      "sidePanels",
+      "logo",
+      "laces",
+      "tongue",
+      "heel",
+      "midsole",
+      "outsole",
+      "stitching",
+      "eyelets",
+      "collar"
+    ],
+    "defaultColors": {
+      "upper": "#F4F2EC",
+      "toeBox": "#F4F2EC",
+      "sidePanels": "#F4F2EC",
+      "logo": "#E8E5DC",
+      "laces": "#FFFFFF",
+      "tongue": "#F4F2EC",
+      "heel": "#F4F2EC",
+      "midsole": "#FFFFFF",
+      "outsole": "#B97E4B",
+      "stitching": "#F4F2EC",
+      "eyelets": "#FFFFFF",
+      "collar": "#F4F2EC"
+    }
+  },
+  {
+    "slug": "air-jordan-1",
+    "parts": [
+      "upper",
+      "toeBox",
+      "sidePanels",
+      "logo",
+      "laces",
+      "tongue",
+      "heel",
+      "midsole",
+      "outsole",
+      "stitching",
+      "eyelets",
+      "collar"
+    ],
+    "defaultColors": {
+      "upper": "#F2F0EB",
+      "toeBox": "#F2F0EB",
+      "sidePanels": "#F2F0EB",
+      "logo": "#171717",
+      "laces": "#171717",
+      "tongue": "#F2F0EB",
+      "heel": "#C8102E",
+      "midsole": "#FFFFFF",
+      "outsole": "#C8102E",
+      "stitching": "#F2F0EB",
+      "eyelets": "#171717",
+      "collar": "#C8102E"
+    }
+  },
+  {
+    "slug": "dunk-low",
+    "parts": [
+      "upper",
+      "toeBox",
+      "sidePanels",
+      "logo",
+      "laces",
+      "tongue",
+      "heel",
+      "midsole",
+      "outsole",
+      "stitching",
+      "eyelets",
+      "collar"
+    ],
+    "defaultColors": {
+      "upper": "#F5F5F3",
+      "toeBox": "#F5F5F3",
+      "sidePanels": "#F5F5F3",
+      "logo": "#191919",
+      "laces": "#191919",
+      "tongue": "#F5F5F3",
+      "heel": "#191919",
+      "midsole": "#191919",
+      "outsole": "#191919",
+      "stitching": "#F5F5F3",
+      "eyelets": "#191919",
+      "collar": "#191919"
+    }
+  },
+  {
+    "slug": "air-max",
+    "parts": [
+      "upper",
+      "toeBox",
+      "sidePanels",
+      "logo",
+      "laces",
+      "tongue",
+      "heel",
+      "midsole",
+      "outsole",
+      "stitching",
+      "eyelets",
+      "collar"
+    ],
+    "defaultColors": {
+      "upper": "#2B2B2B",
+      "toeBox": "#2B2B2B",
+      "sidePanels": "#2B2B2B",
+      "logo": "#FF5A1F",
+      "laces": "#2B2B2B",
+      "tongue": "#2B2B2B",
+      "heel": "#2B2B2B",
+      "midsole": "#F4F4F2",
+      "outsole": "#111111",
+      "stitching": "#2B2B2B",
+      "eyelets": "#2B2B2B",
+      "collar": "#2B2B2B"
+    }
+  }
+]
